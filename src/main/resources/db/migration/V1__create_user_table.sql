@@ -1,0 +1,10 @@
+CREATE TABLE users (
+
+    id UUID PRIMARY KEY,
+    email VARCHAR(60) NOT NULL UNIQUE,
+    hash_pass VARCHAR(255) NOT NULL,
+    role VARCHAR(20) NOT NULL DEFAULT 'USER',
+    created_at TIMESTAMP NOT NULL DEFAULT NOW()
+
+
+)
